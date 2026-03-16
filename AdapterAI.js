@@ -3,6 +3,15 @@
  * Adds a menu via installable trigger (no conflict with existing onOpen()).
  */
 
+/**
+ * Точка входа при открытии таблицы.
+ */
+function onOpen(e) {
+    if (typeof LLM_onOpen_ === 'function') {
+        LLM_onOpen_();
+    }
+}
+
 // ===== Sheet-visible formula function =====
 function LLM(prompt, systemPrompt, model, temperature, maxOutputTokens) {
     return LLMCoreGPT.LLM(prompt, systemPrompt, model, temperature, maxOutputTokens);
