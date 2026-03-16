@@ -12,6 +12,7 @@
 6. Перезагрузите таблицу (F5) → появится меню LLM → Set API key
 7. Вставьте OpenAI API key, получаем здесь https://platform.openai.com/api-keys
 8. Цены на модели https://developers.openai.com/api/docs/pricing, по умолчанию gpt-4.1-mini
+9. Видео-инструкция: https://www.youtube.com/watch?v=4beghb8g6VE
 
 ## Формула
 
